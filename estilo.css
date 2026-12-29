@@ -1,0 +1,32 @@
+@font-face{font-family:"Pixelify";src:url("fontes/PixelifySans.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"Lexend";src:url("fontes/Lexend.ttf") format("truetype");font-display:swap}
+:root{--contorno:#1e1626;--tinta:#2d2438;--papel:#f4eee0;--branco:#fffbf2;--coral:#ec8a68;--damasco:#f5ad6b;
+--manteiga:#ffe39b;--turquesa:#55b9b5;--onda:#2f8fa3;--espuma:#dcf6ef;--lavanda:#9d8fd1;--ameixa:#734a87}
+*{box-sizing:border-box}
+html{background:linear-gradient(180deg,#4f5fa8 0%,var(--ameixa) 30%,var(--coral) 70%,var(--damasco) 100%) fixed}
+body{margin:0;font-family:"Lexend",system-ui,sans-serif;color:var(--tinta);line-height:1.65}
+img{image-rendering:pixelated;max-width:100%;display:block}
+.capa{max-width:1024px;margin:0 auto;border-bottom:6px solid var(--contorno)}
+main{max-width:760px;margin:-28px auto 48px;padding:0 16px;position:relative}
+.caixa{background:var(--papel);border:4px solid var(--contorno);box-shadow:6px 6px 0 var(--contorno);
+padding:22px 26px;margin-bottom:28px;border-radius:4px}
+.caixa.clara{background:var(--branco)}
+h1,h2,h3,.botao,.selo{font-family:"Pixelify",monospace;letter-spacing:.5px}
+h1{font-size:2rem;margin:.2rem 0 .6rem;color:var(--contorno)}
+h2{font-size:1.35rem;margin:1.8rem 0 .4rem;color:var(--onda)}
+h2:first-of-type{margin-top:.6rem}
+.topo{display:flex;align-items:center;gap:16px}
+.topo img{width:72px;height:72px;border:4px solid var(--contorno);border-radius:14px}
+.selos{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 4px}
+.selo{background:var(--turquesa);color:var(--branco);border:3px solid var(--contorno);padding:4px 12px;border-radius:999px;font-size:.95rem}
+.selo.c{background:var(--coral)}.selo.m{background:var(--lavanda)}
+.botao{display:inline-block;background:var(--manteiga);color:var(--contorno);border:4px solid var(--contorno);
+box-shadow:4px 4px 0 var(--contorno);padding:8px 18px;text-decoration:none;font-size:1.1rem;margin:6px 10px 6px 0}
+.botao:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--contorno)}
+.resumo{background:var(--espuma);border:3px dashed var(--onda);padding:12px 16px;border-radius:4px}
+.resumo li{margin:2px 0}
+small,.nota{color:#6b6076}
+a{color:var(--onda)}
+.idiomas{text-align:right;font-family:"Pixelify",monospace;margin-bottom:-6px}
+footer{text-align:center;color:var(--branco);font-family:"Pixelify",monospace;padding:0 16px 32px;text-shadow:2px 2px 0 var(--contorno)}
+footer a{color:var(--manteiga)}
