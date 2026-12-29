@@ -27,6 +27,7 @@ box-shadow:4px 4px 0 var(--contorno);padding:8px 18px;text-decoration:none;font-
 .resumo li{margin:2px 0}
 small,.nota{color:#6b6076}
 a{color:var(--onda)}
-.idiomas{text-align:right;font-family:"Pixelify",monospace;margin-bottom:-6px}
+.idiomas{text-align:right;font-family:"Pixelify",monospace;margin:0 0 10px}
+.idiomas a{background:var(--manteiga);color:var(--contorno);border:3px solid var(--contorno);padding:2px 10px;border-radius:999px;text-decoration:none;margin-left:6px}
 footer{text-align:center;color:var(--branco);font-family:"Pixelify",monospace;padding:0 16px 32px;text-shadow:2px 2px 0 var(--contorno)}
 footer a{color:var(--manteiga)}
